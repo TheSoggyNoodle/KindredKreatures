@@ -1,0 +1,1 @@
+public static class RoundStats{ public static int Captures; public static int MaxCombo; }
